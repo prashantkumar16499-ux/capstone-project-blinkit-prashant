@@ -2,13 +2,13 @@
 Management sign-off on operational adjustments to rider allocation and workflow logic across Stores S16 and S02 to bring SLA compliance above the 90% target.
 
 ### What We Found
-Overall SLA compliance is at 85.4%, falling short of the 90% target, with significant delivery delays concentrated during peak surge hours and specific dark store locations.
+Overall SLA compliance is at 83.41%, falling short of the 90% target, with significant delivery delays concentrated during peak surge hours and specific dark store locations.
 
 
 ### Evidence
 
-* **Store S16:** 24 delayed orders in Grocery & Staples at 7 PM, and 21 delayed orders in Ice Cream & Frozen at 9 PM.
-* **Store S02:** 21 delayed orders in Fruits & Vegetables at 8 PM.
+* **Store S16:** 24 delayed orders in Grocery & Staples at 7 PM, and 23 delayed orders in Ice Cream & Frozen at 8 PM.
+* **Store S02:** 21 delayed orders in Fruits & Vegetables at 9 PM.
 * **Key Bottlenecks:** These category and hour clusters represent the primary bottlenecks driving the overall SLA compliance below the 90% target.
 
 ### Recommendations
