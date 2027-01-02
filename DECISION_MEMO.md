@@ -9,6 +9,9 @@ Overall SLA compliance is at 84.26%, falling short of the 90% target, with signi
 
 * Out of 19,772 delivered orders, 16504 order (83.38%) arived in under 10 minutes.
 * Exactly 173 orders took 10 minutes to deliver.
+* Combining the distinct 'Bangalore' and 'Bengaluru' entries brings Bengaluru's compliance to approximately 85%.
+* Mumbai follows closely with an overall compliance rate of around 83%.
+* These formatting variations represent data hygiene issues that should be resolved during preprocessing for accurate reporting.
 * **Store S16:** 24 delayed orders in Grocery & Staples at 7 PM, and 23 delayed orders in Ice Cream & Frozen at 8 PM.
 * **Store S02:** 21 delayed orders in Fruits & Vegetables at 9 PM.
 * **Key Bottlenecks:** These category and hour clusters represent the primary bottlenecks driving the overall SLA compliance below the 90% target.
