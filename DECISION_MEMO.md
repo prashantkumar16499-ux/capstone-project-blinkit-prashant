@@ -1,3 +1,27 @@
+### Decision Required
+Management sign-off on operational adjustments to rider allocation and workflow logic across Stores S16 and S02 to bring SLA compliance above the 90% target.
+
+### What We Found
+Overall SLA compliance is at 85.4%, falling short of the 90% target, with significant delivery delays concentrated during peak surge hours and specific dark store locations.
+
+
+### Evidence
+
+* **Store S16:** 24 delayed orders in Grocery & Staples at 7 PM, and 21 delayed orders in Ice Cream & Frozen at 9 PM.
+* **Store S02:** 21 delayed orders in Fruits & Vegetables at 8 PM.
+* **Key Bottlenecks:** These category and hour clusters represent the primary bottlenecks driving the overall SLA compliance below the 90% target.
+
+### Recommendations
+Propose data-driven workflow modifications, including dynamic rider allocation during peak hours, reassessing batching logic for high-delay clusters, and targeted staff scheduling at underperforming stores.
+
+### Next Steps
+Establish a two-week implementation timeline with clear task ownership, followed by post-change SLA monitoring to track the impact of rider allocation and batching adjustments.
+
+### Limitations
+Analysis is restricted to synthetic Blinkit order data from Mumbai and Bengaluru, excluding external environmental factors like traffic or weather variability, and relies on historical simulation rather than live GPS tracking.
+
+### AI Usage Log
+
 
 
 |                         |                                                                    |                                        |                                                                |
